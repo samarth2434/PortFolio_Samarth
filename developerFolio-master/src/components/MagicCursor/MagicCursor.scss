@@ -1,0 +1,88 @@
+@import "../../_globalColor";
+
+.magic-cursor {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 2px solid $buttonColor;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: all 0.2s ease-out;
+  mix-blend-mode: difference;
+}
+
+.magic-cursor-dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background-color: $buttonColor;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  transition: all 0.15s ease-out;
+}
+
+/* Link hover style */
+.cursor-link {
+  width: 60px;
+  height: 60px;
+  border-width: 3px;
+  background-color: rgba($buttonColor, 0.1);
+}
+
+.cursor-dot-link {
+  width: 4px;
+  height: 4px;
+}
+
+/* Text input style */
+.cursor-text {
+  width: 2px;
+  height: 30px;
+  border-radius: 2px;
+  border: none;
+  background-color: $buttonColor;
+}
+
+.cursor-dot-text {
+  opacity: 0;
+}
+
+.cursor-trail {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle, $buttonColor 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  animation: trailFade 0.5s ease-out forwards;
+  opacity: 0.6;
+}
+
+.trail-link {
+  background: radial-gradient(circle, $buttonColor 0%, rgba($buttonColor, 0.5) 50%, transparent 70%);
+  width: 30px;
+  height: 30px;
+}
+
+@keyframes trailFade {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .magic-cursor,
+  .magic-cursor-dot,
+  .cursor-trail {
+    display: none;
+  }
+}

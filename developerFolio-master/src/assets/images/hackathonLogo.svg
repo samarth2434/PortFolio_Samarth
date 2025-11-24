@@ -1,0 +1,28 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hackGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#hackGrad)"/>
+  
+  <!-- Laptop -->
+  <rect x="40" y="70" width="120" height="70" rx="5" fill="white" opacity="0.9"/>
+  <rect x="50" y="80" width="100" height="50" fill="#4facfe"/>
+  
+  <!-- Code Lines -->
+  <line x1="60" y1="95" x2="85" y2="95" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60" y1="105" x2="100" y2="105" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60" y1="115" x2="90" y2="115" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Laptop Base -->
+  <path d="M 30 140 L 170 140 L 165 150 L 35 150 Z" fill="white" opacity="0.9"/>
+  
+  <!-- Trophy Icon -->
+  <circle cx="130" cy="100" r="12" fill="#FFD700" stroke="white" stroke-width="2"/>
+  <path d="M 125 105 L 135 105 L 133 115 L 127 115 Z" fill="#FFD700"/>
+  <rect x="125" y="115" width="10" height="3" fill="#FFD700"/>
+</svg>
